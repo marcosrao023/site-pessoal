@@ -1,0 +1,51 @@
+body{
+font-family:Arial, Helvetica, sans-serif
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;  
+    padding: 10px;
+    transition: transform 1.4s ease;
+  
+}
+
+h1:hover{
+  transform: scale(1.15);
+
+}
+
+img {
+    width: 100px;
+  height: 100px;
+    border-radius: 50%;
+    float: right;
+  margin-right: 35px;
+    object-fit: cover;
+    transition: transform 1.4s ease;
+  
+
+}
+
+img:hover{
+  transform: scale(1.50);
+
+
+}
+
+nav{
+  color: rgba(215, 221, 227, 0.009);
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  
+}
+
+button:hover {
+  background-color: rgb(210, 21, 21);
+}
+
+a {background-color: aliceblue;}
